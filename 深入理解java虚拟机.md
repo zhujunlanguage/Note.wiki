@@ -1,1 +1,0 @@
-[part 2 内存区域](https://github.com/zhujunlanguage/-/wiki/part-2-%E5%86%85%E5%AD%98%E5%8C%BA%E5%9F%9F)
