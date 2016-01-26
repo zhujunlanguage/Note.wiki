@@ -52,3 +52,25 @@
 * 本机直接内存溢出 -XX: MaxDirectMemeorySize
 
 ***
+
+
+###gc与内存分配策略
+####主要问题: 
+
+* 哪些内存需要回收
+* 什么时候回收
+* 如何回收
+
+####对象是否还活着？
+- 引用计数法：
+被引用时加1，引用失效时-1，为0代表对象不可再使用(无法解决相互引用的情况)
+- 可达性分析算法
+通过一系列的称为 **GC Roots** 对象作为起点，从这些节点开始向下搜索，搜索走过的路径称为引用链(**Reference chain**)。当一个对象到GC Roots没有任何引用链时，证明此对象是不可用的。
+####引用是什么
+- 强引用(Strong Reference)
+强引用指```java
+Object obj = new Object()
+```这类引用，只要强引用还存在,gc就不会回收被引用的对象
+- 软引用(Soft Reference)
+- 弱引用(Weak Reference)
+- 虚引用(Phantom Reference)
