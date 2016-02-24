@@ -39,7 +39,7 @@ Spark上分为2类task。
    A ShuffleMapTask divides the elements of an RDD into multiple buckets (based on a partitioner specified in the ShuffleDependency)
 
 - resultTask
- * A task that sends back the output to the driver application.
+  A task that sends back the output to the driver application.
 
 9. Partition
 Partition类似hadoop的Split，计算是以partition为单位进行的，当然partition的划分依据有很多，这是可以自己定义的，像HDFS文件，划分的方式就和MapReduce一样，以文件的block来划分不同的partition。总而言之，Spark的partition在概念上与hadoop中的split是相似的，提供了一种划分数据的方式。
