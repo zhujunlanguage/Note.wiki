@@ -43,7 +43,7 @@ RDD操作:
 比较复杂，注意区分[分区依赖还是数据依赖][5]  
 
 这样区分依赖，是为了在窄依赖时方便计算与恢复数据，宽依赖可能要用类似map-reduce的操作了
-
+> 对于两个或两个以上的 RDD 聚合，当且仅当聚合后的 RDD 中 partitioner 类别及 partition 个数与前面的 RDD 都相同，才会与前面的 RDD 构成 1:1 的关系。否则，只能是 ShuffleDependency
 
 ####Spark Job Scheduler
 
